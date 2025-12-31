@@ -99,6 +99,9 @@ body {
     display: flex;
     align-items: center;
     gap: 0.75rem;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
     padding: 1rem 2rem;
     background-color: var(--primary-color);
     color: white;
@@ -120,6 +123,7 @@ header {
     background-color: var(--primary-color);
     color: white;
     padding: 1rem 0;
+    position: -webkit-sticky;
     position: sticky;
     top: 0;
     z-index: 100;
