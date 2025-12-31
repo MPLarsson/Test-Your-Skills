@@ -9,6 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/b5704acabc.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="/styles/index.css">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
     <title>Test My Skills</title>
 </head>
 <body>
@@ -27,7 +28,12 @@
     <header>
         <nav>
             <h1>BHROMAON</h1>
-            <ul>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
                 <li><a href="#who"></a>WHO WE ARE</li>
                 <li><a href="#what"></a>WHAT WE DO</li>
                 <li><a href="#travel"></a>TRAVEL WITH US</li>
@@ -109,7 +115,7 @@
                 <img src="/images/Tourist.png" alt="Tourist" class="testimonial-img">
                 <div class="testimonial-content">
                     <h3>SAM SUMON</h3>
-                    <p>But I must explain to you how all this mistaken idea of accont to denouncinpleasure and praising pain But I must explain to you how all this mistaken idea of account to nai denouncing pleasure and praising pain was account born and i account will give oyou a complete account of the system was account born and i account will give you a nai the complete account of the system</p>
+                    <p><i class="fa-solid fa-quote-left fa-2xl" style="color: #1a81d1;"></i>But I must explain to you how all this mistaken idea of accont to denouncinpleasure and praising pain But I must explain to you how all this mistaken idea of account to nai denouncing pleasure and praising pain was account born and i account will give oyou a complete account of the system was account born and i account will give you a nai the complete account of the system</p>
                 </div>
             </div>
         </section>
@@ -126,5 +132,24 @@
             <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p" style="color: #ffffff;"></i></a>
         </div>
     </footer>
+    
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking on a nav item
+        document.querySelectorAll('.nav-menu li').forEach(item => {
+            item.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
 </body>
 </html>
